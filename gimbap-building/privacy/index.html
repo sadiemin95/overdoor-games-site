@@ -13,33 +13,50 @@
     <article class="document">
       <p class="eyebrow">GIMBAP BUILDING</p>
       <h1>개인정보처리방침</h1>
-      <p class="policy-date">시행일: 2026년 11월 24일</p>
-      <section><h2>1. 수집하는 정보</h2>
-        <p>「김밥, 빌딩이 되다」는 계정 가입을 요구하지 않으며, OVERDOOR는 앱을 통해 개인정보, 광고 식별자, 위치 정보, 연락처, 분석 정보 또는 충돌 정보를 수집하거나 서버로 전송하지 않습니다. 게임 진행, 조리 상태, 앨범, 환경 설정과 복구용 저장본은 기기 안에 저장됩니다. 클라우드 동기화는 제공하지 않습니다. 설정의 데이터 초기화로 이 데이터와 복구용 저장본을 삭제할 수 있습니다. 앱 삭제, 기기 변경 또는 저장 공간 문제로 진행 데이터가 사라질 수 있습니다.</p>
+      <p class="policy-date">시행일: 2026년 12월 26일</p>
+      <p>OVERDOOR는 「김밥, 빌딩이 되다」의 본편을 별도 회원가입 없이 제공합니다. 아래 안내는 설치한 버전에서 지원하는 기능에 적용됩니다. 주간 대회는 1.1.0부터 지원합니다.</p>
+      <section><h2>1. 게임 저장과 복원</h2>
+        <p>진행 상황, 조리 상태, 앨범, 설정과 복구용 저장본은 기기에 저장됩니다. iCloud 저장을 이용하면 상금 수령 내역이 포함된 저장본이 이용자의 iCloud에 보관될 수 있습니다. 기기 초기화와 iCloud 저장본 관리는 별개입니다.</p>
       </section>
-      <section><h2>2. 외부 서비스</h2>
-        <p>앱은 광고, 분석 도구 또는 소셜 로그인 서비스를 사용하지 않습니다. 앱을 다운로드하고 업데이트하는 과정에서 Apple이 처리하는 정보에는 Apple의 개인정보 처리방침이 적용됩니다.</p>
+      <section><h2>2. 주간 대회와 상금</h2>
+        <p>Game Center에 로그인한 경우 순위와 입상 여부, 상금을 자동으로 확인할 수 있습니다. 참가, 점수 제출, 상금 수령과 복원 과정에서도 대회 서버에 연결합니다. 순위전을 시작하지 않아도 조회가 이루어질 수 있습니다.</p>
+        <ul>
+          <li>사용자 ID — Game Center 플레이어 식별자를 해시한 값으로 참가자와 수령자를 구분합니다. 인증 서명과 시각 등은 Apple 계정의 플레이어임을 확인하는 데 사용합니다.</li>
+          <li>기기 ID — 상금 수령 시 앱 설치별로 생성한 임의 식별자를 수령 기록에 연결해 재시도와 중복 지급을 구분합니다.</li>
+          <li>제품 상호 작용 — 도전 시각과 참여 기록으로 남은 횟수와 제출 가능 시간을 확인합니다.</li>
+          <li>게임 플레이 콘텐츠 — 제출한 플레이 기록으로 점수를 검증하고 주간 최고 점수와 순위, 입상 및 상금 수령 상태를 관리합니다. Game Center에도 점수를 제출하며 순위표에 플레이어 표시 이름과 점수가 보일 수 있습니다.</li>
+        </ul>
+        <p>위 기록은 계정과 연결되며 게임 기능에만 사용합니다. 광고나 다른 회사의 앱 또는 웹사이트를 넘나드는 추적에 사용하거나 판매하지 않습니다.</p>
       </section>
-      <section><h2>3. 고객지원</h2>
-        <p><a href="mailto:support@overdoor.games">support@overdoor.games</a>로 문의하면 사용자가 이메일에 포함한 주소, 내용, 첨부파일을 문의 처리와 답변을 위해 사용합니다. 관련 법적 의무가 없고 지원에 더 이상 필요하지 않으면 해당 정보를 삭제합니다.</p>
+      <section><h2>3. 처리 서비스와 보관 기간</h2>
+        <p>Apple은 Game Center와 iCloud를 제공합니다. 대회 서버 운영과 데이터 저장은 Cloudflare, Inc.의 Workers와 D1을 이용합니다. 연결 시 IP 주소 등 통신 정보가 처리되며 게임의 대회 기록에는 IP 주소를 저장하지 않습니다. 요청 시 암호화된 연결로 전송되며 해외에서 처리될 수 있습니다. 현재 대회 데이터베이스는 아시아 태평양 지역에서 운영됩니다.</p>
+        <p>도전별 기록은 대회 종료 후 정기 정리 작업으로 삭제합니다. 지난 순위 확인과 기한 없는 상금 수령, 중복 지급 방지에 쓰는 주간 기록과 수령 내역은 자동 만료 없이 해당 기능 운영에 필요한 동안 보관합니다. 기기 초기화로 서버 기록은 삭제되지 않습니다. 삭제 시 과거 순위 확인이나 상금 복구가 어려울 수 있습니다.</p>
+        <p><a href="https://www.apple.com/kr/legal/privacy/">Apple 개인정보 처리방침</a> / <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보 처리방침</a></p>
       </section>
-      <section><h2>4. 아동의 개인정보</h2>
-        <p>앱은 이용자의 연령을 포함한 개인정보를 고의로 수집하지 않습니다. 아동이 고객지원 이메일을 통해 개인정보를 보낸 사실을 알게 된 경우 삭제를 요청할 수 있습니다.</p>
-      </section>
-      <section><h2>5. 변경 및 문의</h2>
-        <p>이 방침이 변경되면 이 페이지에 시행일과 함께 게시합니다. 개인정보 관련 문의는 <a href="mailto:support@overdoor.games">support@overdoor.games</a>로 보내주세요.</p>
+      <section><h2>4. 문의와 권리 행사</h2>
+        <p>개인정보 열람, 정정, 삭제, 처리 정지와 동의 철회 요청은 OVERDOOR 고객지원 <a href="mailto:support@overdoor.games">support@overdoor.games</a>로 보내주세요. 아동의 법정대리인도 요청할 수 있습니다. Apple 계정 암호나 인증 코드는 보내지 마세요.</p>
+        <p>문의 이메일 주소와 내용, 첨부파일은 요청 확인과 답변에 사용합니다. 처리 목적이 끝나면 법령에 따라 보관해야 하는 경우를 제외하고 관련 정보를 삭제합니다. 변경 사항은 이 페이지에 시행일과 함께 공지합니다.</p>
       </section>
       <hr>
       <section lang="en">
-        <h2>Privacy Policy</h2><p class="policy-date">Effective date: November 24, 2026</p>
-        <h3>Information we collect</h3>
-        <p>김밥, 빌딩이 되다 does not require an account. OVERDOOR does not collect or transmit personal information, advertising identifiers, location, contacts, analytics, or crash data through the app. Progress, cooking state, album, preferences and recovery copies are stored on the device. Cloud sync is not provided. Reset Data in Settings removes these records and recovery copies. Uninstalling the app, changing devices or storage problems may cause progress to be lost.</p>
-        <h3>External services</h3>
-        <p>The app does not use advertising, analytics, or social sign-in services. Information processed by Apple when the app is downloaded or updated is governed by Apple's privacy policy.</p>
-        <h3>Support communications</h3>
-        <p>If you contact <a href="mailto:support@overdoor.games">support@overdoor.games</a>, we use the address, message, and attachments you provide to respond to and resolve your request. We delete this information when it is no longer needed for support, unless retention is legally required.</p>
-        <h3>Children and changes</h3>
-        <p>The app does not knowingly collect personal information, including age. Updates to this policy will be posted here with a revised effective date. Privacy questions may be sent to <a href="mailto:support@overdoor.games">support@overdoor.games</a>.</p>
+        <h2>Privacy Policy</h2><p class="policy-date">Effective December 26, 2026</p>
+        <p>OVERDOOR offers Gimbap Building without separate registration. This notice applies to features available in your version. Weekly contests are available from version 1.1.0.</p>
+        <h3>Game saves</h3>
+        <p>Progress, cooking state, album, settings and recovery copies are stored locally. If you use iCloud saves, your save may include prize receipts. Resetting local data does not manage your iCloud copies.</p>
+        <h3>Weekly contests</h3>
+        <p>When signed into Game Center, the game can automatically check standings and prizes even before a ranked attempt. It also connects when entering, submitting, claiming or restoring rewards. We verify Apple authentication signatures and timestamps and link the following data to your account solely for app functionality.</p>
+        <ul>
+          <li>User ID — a hashed Game Center player ID identifies competitors and recipients.</li>
+          <li>Device ID — a random installation identifier on prize receipts distinguishes retries and prevents duplicate awards.</li>
+          <li>Product interaction — attempt times and participation records enforce entry and submission limits.</li>
+          <li>Gameplay content — submitted play records support score validation, weekly bests, ranks and reward status. Game Center receives scores and may show your display name and score on leaderboards.</li>
+        </ul>
+        <p>We do not sell this data or use it for ads or cross-app or cross-site tracking.</p>
+        <h3>Providers and retention</h3>
+        <p>Apple provides iCloud and Game Center. Cloudflare, Inc. provides Workers and D1 for contest processing and storage. Requests are encrypted in transit and may be processed abroad. The database currently runs in Asia Pacific. Network processing includes IP addresses, which are not stored in game standings or prize records.</p>
+        <p>Scheduled cleanup removes individual attempts after each contest. Weekly results and prize records have no automatic expiry while needed for historical standings, late claims and duplicate prevention. Resetting local data leaves server records intact. Deletion can prevent recovery of ranks or prizes.</p>
+        <h3>Contact and rights</h3>
+        <p>Contact <a href="mailto:support@overdoor.games">support@overdoor.games</a> for access, correction, deletion, restriction or withdrawal of consent, including requests by guardians for children. Never share passwords or verification codes. We use your email address, message and attachments to handle requests and delete them when no longer needed unless legally required to retain them. We post changes here with the effective date.</p>
       </section>
     </article>
     <footer><a href="../support/">고객지원</a> · © 2026 OVERDOOR</footer>
